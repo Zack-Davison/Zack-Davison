@@ -1,36 +1,30 @@
 # Hi there 👋, I'm Zack Davison
 
-I'm an **IT Apprentice** at a fintech company in **Belfast**, passionate about exploring, learning and building all things related to technology.
+I'm a Technology Apprentice gaining hands-on experience across operations and cloud engineering.
 
-💻 **What I Like To Do**  
-- Python & JavaScript development  
-- Full-stack web apps with **React.js**, **Express.js**, **Postgres**, and **Supabase**  
-- Learning **Cloud Computing** on **GCP**
-- Carry out IT support for my family business
- 
+## What I've worked with
 
-🚀 **Featured Project**  
-Check out my **[IoT Sensor Logging System](https://github.com/Zack-Davison/Iot-Sensor-logging-system)** – a project where I collect, transmit and visualize real-time sensor data. It’s a perfect mix of software, hardware, and data handling!  
+- ⚙️ **CI/CD:** troubleshooting and optimising automated build and test pipelines
+- 🐳 **Cloud & Containers:** working with Docker, Kubernetes, Argo and Google Cloud Platform
+- 🐧 **Linux & Windows:** first-line system troubleshooting and support
+- 🐍 **Scripting:** Python and Bash for automation
 
-🌱 **Currently Learning**  
-- Cloud Concepts and GCP
+## Experience so far
 
-🎯 **Fun Fact / Interests**  
-- When I’m not coding and learning I like to golf ⛳️  
+- Supporting live systems: triaging issues, monitoring and working through incidents
+- Helping developers by keeping build pipelines and the images behind them running smoothly
 
-📫 **Connect with Me**  
-[LinkedIn](https://www.linkedin.com/in/zack-davison)  
+## 🌱 Currently learning
+- Kubernetes in more depth
+- Argo Workflows in more depth
 
----
 
-### 🔧 Tech Stack
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white)
-![GCP](https://img.shields.io/badge/-GCP-F05032?style=flat&logo=googlecloud&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
+## 🧰 Tech I use
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+![Argo](https://img.shields.io/badge/Argo_Workflows-EF7B4D?logo=argo&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/GCP-4285F4?logo=googlecloud&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?logo=apachemaven&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
