@@ -18,6 +18,9 @@ I'm a Technology Apprentice gaining hands-on experience across operations and cl
 - Kubernetes in more depth
 - Argo Workflows in more depth
 
+## 🍎 Outside of work
+
+I also develop systems for my family's apple food processing business, building tools to support day-to-day operations. These projects are kept in private repositories.
 
 ## 🧰 Tech I use
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
